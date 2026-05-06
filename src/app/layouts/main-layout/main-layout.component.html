@@ -1,0 +1,53 @@
+<!-- <app-header></app-header>
+
+<div class="d-flex">
+  <app-sidebar></app-sidebar>
+
+  <div class="flex-grow-1 p-3">
+    <router-outlet></router-outlet>
+  </div>
+</div> -->
+
+<!-- <div class="app-container">
+
+
+  <app-header (toggleSidebar)="toggleSidebar()"></app-header>
+
+  <div class="layout">
+
+ 
+    <app-sidebar [collapsed]="isCollapsed"></app-sidebar>
+
+    
+    <div class="content" [class.expanded]="isCollapsed">
+      <router-outlet></router-outlet>
+    </div>
+
+  </div>
+
+</div> -->
+
+<div class="app-container">
+
+  <app-header (toggleSidebar)="toggleSidebar()"></app-header>
+
+  <!-- overlay for mobile -->
+  <div class="backdrop" 
+       *ngIf="isMobileSidebarOpen"
+       (click)="closeSidebar()">
+  </div>
+
+  <div class="layout">
+
+    <app-sidebar 
+      [collapsed]="isCollapsed"
+      [mobileOpen]="isMobileSidebarOpen">
+    </app-sidebar>
+
+    <div class="content" [class.expanded]="isCollapsed">
+      <router-outlet></router-outlet>
+    </div>
+
+  </div>
+
+</div>

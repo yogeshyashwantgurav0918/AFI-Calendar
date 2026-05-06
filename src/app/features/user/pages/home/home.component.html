@@ -1,0 +1,125 @@
+<div class="main-container">
+
+  <!-- HEADER -->
+  <div class="top-bar">
+    <h2>User Landing Page</h2>
+    <!-- <span class="logout">Logout</span> -->
+  </div>
+
+  <!-- FILTERS -->
+  <!-- <div class="filter-row">
+    <div>UserName <span class="badge">rahul</span></div>
+    <div>Date <span class="badge">14-Mar-21</span></div>
+
+    <div>Location <span class="dropdown">Loma ▼</span></div>
+    <div>Month <span class="dropdown">Jan ▼</span></div>
+    <div>Year <span class="dropdown">2021 ▼</span></div>
+  </div> -->
+  <div class="filter-row">
+
+  <div class="filter-item">
+    <span class="label-text">User Name</span>
+    <span class="badge">rahul</span>
+  </div>
+
+  <div class="filter-item">
+    <span class="label-text">Date</span>
+    <span class="badge">14-Mar-21</span>
+  </div>
+
+  <div class="filter-item">
+    <span class="label-text">Location</span>
+    <span class="dropdown">Loma ▼</span>
+  </div>
+
+  <div class="filter-item">
+    <span class="label-text">Month</span>
+    <span class="dropdown">Jan ▼</span>
+  </div>
+
+  <div class="filter-item">
+    <span class="label-text">Year</span>
+    <span class="dropdown">2021 ▼</span>
+  </div>
+
+</div>
+
+
+
+  <!-- CALENDAR -->
+  <table class="calendar-table">
+
+    <!-- HEADER ROW -->
+    <tr>
+      <th class="date-col">Date</th>
+      <th *ngFor="let d of [1,2,3,4,5,6,7]">{{d}}</th>
+    </tr>
+
+    <!-- DATA ROWS -->
+    <tr *ngFor="let week of weeks">
+      <td class="label">{{week.label}}</td>
+
+      <td *ngFor="let day of week.days" class="cell">
+        <!-- <div class="date-num" *ngIf="day">{{day.day}}</div> -->
+
+        <div class="task" *ngIf="day?.task" (click)="goToUpload(day)">
+          {{day.task}}
+        </div>
+      </td>
+    </tr>
+
+    <!-- EXTRA DATE ROWS LIKE IMAGE -->
+    <tr class="date-row">
+      <td class="date-label">Date</td>
+      <td *ngFor="let d of [8,9,10,11,12,13,14]">{{d}}</td>
+    </tr>
+
+    <tr>
+      <td class="label">As above</td>
+      <td *ngFor="let d of [].constructor(7)"></td>
+    </tr>
+
+    <tr class="date-row">
+      <td class="date-label">Date</td>
+      <td *ngFor="let d of [15,16,17,18,19,20,21]">{{d}}</td>
+    </tr>
+
+    <tr>
+      <td class="label">As above</td>
+      <td *ngFor="let d of [].constructor(7)"></td>
+    </tr>
+
+    <tr class="date-row">
+      <td class="date-label">Date</td>
+      <td *ngFor="let d of [22,23,24,25,26,27,28]">{{d}}</td>
+    </tr>
+
+    <tr>
+      <td class="label">As above</td>
+      <td *ngFor="let d of [].constructor(7)"></td>
+    </tr>
+
+    <tr class="date-row">
+      <td class="date-label">Date</td>
+      <td *ngFor="let d of [29,30,31,'','','','']">{{d}}</td>
+    </tr>
+
+    <tr>
+      <td class="label">As above</td>
+      <td *ngFor="let d of [].constructor(7)"></td>
+    </tr>
+
+  </table>
+  <!-- Footer Notes -->
+   <p>
+  <div class="notes-box">
+  <h4>Notes</h4>
+  <ul>
+    <li>User can filter Calendar Data with Year, Month, Location</li>
+    <li>Click on any task to view or submit details</li>
+    <li>Task colors follow defined business rules</li>
+    <li>Only assigned tasks are visible in the calendar</li>
+    <li>Location is fixed per user</li>
+  </ul>
+</div>
+</div>

@@ -1,0 +1,143 @@
+<div class="upload-wrapper">
+  <div class="upload-card">
+
+    <!-- HEADER -->
+    <div class="header">
+      <h2>User Upload Page</h2>
+      <span class="badge">{{ type || 'Task' }}</span>
+    </div>
+
+    <!-- ================= SECTION 1 ================= -->
+    <div class="section">
+      <h3>Task Upload Screen</h3>
+
+      <div class="form-row">
+        <label>Location</label>
+        <div class="form-control">
+          <input type="text" [(ngModel)]="location" />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>User Name</label>
+        <div class="form-control">
+          <input type="text" [(ngModel)]="userName" />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Type</label>
+        <div class="form-control">
+          <select [(ngModel)]="type">
+            <option value="">Select</option>
+            <option value="Monthly">Monthly</option>
+            <option value="Yearly">Yearly</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Due Date</label>
+        <div class="form-control">
+          <input type="date" [(ngModel)]="dueDate" />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Upload Date</label>
+        <div class="form-control">
+          <input type="date" [(ngModel)]="uploadDate" />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Task</label>
+        <div class="form-control">
+          <select [(ngModel)]="task">
+            <option value="">Select Task</option>
+            <option value="CIF">CIF (Continuous Improvement Forum)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= SECTION 2 ================= -->
+    <div class="section">
+      <h3>Upload Details</h3>
+
+      <p class="info-text">
+        Download the template, fill the data, and upload the completed file.
+      </p>
+
+      <div class="form-row">
+        <label>Template Link</label>
+        <div class="form-control">
+          <input type="text" placeholder="Template Link"  />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Attachment</label>
+        <div class="form-control">
+          <input type="file" (change)="onFileSelected($event)" />
+          <button class="upload-btn">Upload</button>
+          <span *ngIf="attachment" class="file-name">{{attachment}}</span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Genie Number</label>
+        <div class="form-control">
+          <input type="text" [(ngModel)]="genieNumber" />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Not Applicable</label>
+        <div class="form-control checkbox-inline">
+          <input type="checkbox" [(ngModel)]="notApplicable" />
+
+          <input 
+            *ngIf="notApplicable"
+            type="text"
+            [(ngModel)]="reason"
+            class="reason-box"
+          />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Comments</label>
+        <div class="form-control">
+          <textarea [(ngModel)]="comments"></textarea>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= SECTION 3 ================= -->
+    <div class="section">
+      <h3>Super Admin</h3>
+
+      <div class="form-row">
+        <label>Super Admin Comments</label>
+        <div class="form-control">
+          <textarea [(ngModel)]="superUserComments"></textarea>
+        </div>
+      </div>
+    </div>
+
+    <!-- SUBMIT -->
+    <button class="submit-btn" (click)="submitTask()">
+      Submit Task →
+    </button>
+<div class="notes">
+  <h4>Notes</h4>
+  <ul>
+    <li>Task can be assigned to User by Admin</li>
+    <li>User will get this screen to upload self task</li>
+    <li>Mail will be sent to Super User if task is submitted</li>
+    <li>Task fields will be enabled/disabled as per configuration</li>
+  </ul>
+</div>
+  </div>
+</div>

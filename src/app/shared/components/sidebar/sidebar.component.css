@@ -1,0 +1,160 @@
+/* .sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #1f2937;
+  color: white;
+  transition: all 0.3s;
+  padding: 15px 10px;
+
+  overflow: hidden;
+}
+
+.sidebar.collapsed {
+  width: 70px;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+}
+
+.menu li {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: 0.2s;
+}
+
+.menu li:hover {
+  background: #374151;
+}
+
+.menu li.active {
+  background: #2563eb;
+}
+
+.menu i {
+  font-size: 18px;
+  margin-right: 10px;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    position: absolute;
+    z-index: 1000;
+  }
+}
+
+     */
+
+     /* .sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #1f2937;
+  color: white;
+  transition: all 0.3s;
+  padding: 15px 10px;
+  overflow: hidden;
+} */
+ .sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #0f172a;
+  color: #e5e7eb;
+  transition: all 0.3s;
+  padding: 15px 10px;
+}
+
+/* collapsed desktop */
+.sidebar.collapsed {
+  width: 70px;
+}
+
+/* MOBILE DRAWER */
+@media (max-width: 768px) {
+
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: -260px;
+    width: 240px;
+    height: 100%;
+    z-index: 1001;
+    transition: 0.3s ease;
+  }
+
+  .sidebar.mobile-open {
+    left: 0;
+  }
+}
+
+/* BACKDROP */
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: 1000;
+}
+
+@media (max-width: 768px) {
+
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: -260px;
+    width: 240px;
+    height: 100%;
+    z-index: 1001;
+    transition: 0.3s ease;
+  }
+
+  .sidebar.mobile-open {
+    left: 0;
+  }
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+}
+
+.menu li {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: 0.2s;
+}
+
+.menu li:hover {
+  background: #374151;
+}
+
+.menu li.active {
+  background: #2563eb;
+}
+
+.menu i {
+  font-size: 18px;
+  margin-right: 10px;
+}

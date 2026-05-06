@@ -1,0 +1,161 @@
+/* ===== WRAPPER ===== */
+.login-wrapper {
+  display: flex;
+  height: 100vh;
+  background: #F4EFF2;
+}
+
+/* ===== LEFT SECTION ===== */
+.login-left {
+  flex: 1;
+  background: #07125E;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  position: relative;
+}
+
+/* BRAND TEXT */
+.brand h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.brand p {
+  font-size: 13px;
+  color: #CBD0E5;
+}
+
+/* CALENDAR GRAPHIC (simple visual feel) */
+.calendar-graphic {
+  margin-top: 30px;
+  width: 180px;
+  height: 180px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+/* decorative circle */
+.circle {
+  width: 80px;
+  height: 80px;
+  background: #1D86FF;
+  border-radius: 50%;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  opacity: 0.7;
+}
+
+/* grid feel */
+.grid {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background: repeating-linear-gradient(
+    90deg,
+    #CBD0E5,
+    #CBD0E5 1px,
+    transparent 1px,
+    transparent 10px
+  );
+}
+
+/* ===== RIGHT SECTION ===== */
+.login-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARD */
+.login-card {
+  width: 100%;
+  max-width: 360px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+/* TITLE */
+.login-card h2 {
+  margin: 0;
+  color: #07125E;
+}
+
+.subtitle {
+  font-size: 12px;
+  color: #8088A7;
+  margin-bottom: 15px;
+}
+
+/* FORM */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+label {
+  font-size: 12px;
+  color: #535983;
+  margin-bottom: 4px;
+}
+
+/* INPUT */
+input,
+select {
+  padding: 9px;
+  border: 1px solid #CBD0E5;
+  border-radius: 6px;
+  font-size: 13px;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus,
+select:focus {
+  border-color: #1D86FF;
+  box-shadow: 0 0 0 2px rgba(29,134,255,0.15);
+}
+
+/* BUTTON */
+.login-btn {
+  width: 100%;
+  padding: 10px;
+  background: #3C2CDA;
+  border: none;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #1D86FF;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .login-wrapper {
+    flex-direction: column;
+  }
+
+  .login-left {
+    display: none;
+  }
+
+  .login-right {
+    flex: none;
+    height: 100vh;
+  }
+}

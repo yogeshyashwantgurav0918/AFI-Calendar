@@ -1,0 +1,55 @@
+<!-- <div class="sidebar" [class.collapsed]="collapsed">
+
+  <div class="logo">
+    <span *ngIf="!collapsed">AFI</span>
+  </div>
+
+  <ul class="menu">
+
+    <li *ngIf="role==='admin'" routerLink="/admin" routerLinkActive="active">
+      <i>📊</i>
+      <span *ngIf="!collapsed">Dashboard</span>
+    </li>
+
+    <li *ngIf="role==='user'" routerLink="/user" routerLinkActive="active">
+      <i>📅</i>
+      <span *ngIf="!collapsed">Home</span>
+    </li>
+
+    <li *ngIf="role==='supervisor'" routerLink="/supervisor" routerLinkActive="active">
+      <i>📄</i>
+      <span *ngIf="!collapsed">Reports</span>
+    </li>
+
+  </ul>
+
+</div> -->
+
+<div class="sidebar"
+     [class.collapsed]="collapsed"
+     [class.mobile-open]="mobileOpen">
+
+  <div class="logo">
+    <span *ngIf="!collapsed">AFI</span>
+  </div>
+
+  <ul class="menu">
+
+    <li *ngIf="role==='admin'" routerLink="/admin" (click)="closeMobile()">
+      <i>📊</i>
+      <span *ngIf="!collapsed">Dashboard</span>
+    </li>
+
+    <li *ngIf="role==='user'" routerLink="/user" (click)="closeMobile()">
+      <i>📅</i>
+      <span *ngIf="!collapsed">Home</span>
+    </li>
+
+    <li *ngIf="role==='supervisor'" routerLink="/supervisor" (click)="closeMobile()">
+      <i>📄</i>
+      <span *ngIf="!collapsed">Reports</span>
+    </li>
+
+  </ul>
+
+</div>
